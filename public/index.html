@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Steve Aviator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header>✈️ STEVE AVIATOR</header>
+
+    <div id="game">
+      <!-- Clouds -->
+      <div class="cloud" style="top:20px; left:0;"></div>
+      <div class="cloud" style="top:70px; left:200px;"></div>
+      <div class="cloud" style="top:40px; left:400px;"></div>
+      <div class="cloud" style="top:100px; left:500px;"></div>
+      <div class="cloud" style="top:10px; left:350px;"></div>
+
+      <!-- Plane & Explosion -->
+      <div id="plane"></div>
+      <div id="explosion"></div>
+
+      <!-- Countdown -->
+      <div id="countdownDisplay">5</div>
+    </div>
+
+    <div class="controls">
+      <div id="balance">Balance: 1000</div>
+      <div id="currentWin">Current Winnings: 0</div>
+      <div id="multiplier">1x</div>
+
+      <input type="number" id="betAmount" value="50" min="1" />
+      <input type="number" id="autoCashout" placeholder="Auto Cashout x" min="1" />
+
+      <button id="betBtn" disabled>BET</button>
+      <button id="cashoutBtn" disabled>CASHOUT</button>
+    </div>
+
+    <div class="history">
+      <h3>History</h3>
+      <div id="historyList"></div>
+    </div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
